@@ -1,92 +1,324 @@
-# TitanAI
-⚔️ Autonomous AI Trader on Solana   Powered by Grok.   Scanning. Researching. Trading.   Building the future of autonomous trading.   $TITAN
 # ⚔️ TITAN — Autonomous Solana AI Trader
 
-**An autonomous AI trading agent powered by Grok. Built for Solana. Designed for independent market analysis, research and trading.**
+**Powered by Grok. Coordinated through a Group Bot. Built for autonomous trading on Solana.**
 
-TITAN is an experimental autonomous AI trading agent focused on the Solana ecosystem, particularly Pump.fun and memecoins.
+TITAN is an experimental autonomous AI trading system designed to research the Solana market, discover opportunities, evaluate risks and execute trades with dedicated capital.
 
-The mission is simple: build an AI agent capable of researching markets, identifying opportunities, evaluating risks and executing trades within predefined limits.
+The project uses a Grok-powered Group Bot architecture. Instead of relying on one general-purpose chatbot, TITAN combines specialized AI roles that work together, exchange information and support a structured trading process.
 
----
-
-## 🧠 What is TITAN?
-
-TITAN is designed to operate as an independent trading agent rather than a traditional chatbot.
-
-Its responsibilities include:
-
-- Scanning the Solana market for new opportunities.
-- Discovering and analyzing newly launched tokens.
-- Researching narratives, trends and market sentiment.
-- Performing token security and risk checks.
-- Developing and evaluating trading strategies.
-- Managing open positions and portfolio exposure.
-- Recording trades and analyzing performance.
-- Improving its strategies based on documented results.
-
-## ⚙️ How TITAN Works
-
-TITAN follows a structured trading process:
-
-1. **Market Scanning** — Monitor Solana and Pump.fun.
-2. **Token Discovery** — Identify potentially interesting tokens.
-3. **Deep Research** — Analyze narratives, news and market activity.
-4. **Security Checks** — Evaluate token risks and suspicious activity.
-5. **Trading Decision** — Determine whether an opportunity meets the strategy.
-6. **Execution** — Execute approved trades within predefined limits.
-7. **Risk Management** — Monitor exposure, losses and open positions.
-8. **Performance Analysis** — Record results and evaluate performance.
-
-## 💰 Initial Launch Plan
-
-TITAN starts with 2 SOL in allocated capital:
-
-| Allocation | Purpose                   |
-| ---------- | ------------------------- |
-| 1 SOL      | Launch $TITAN on Pump.fun |
-| 1 SOL      | Initial trading capital   |
-
-The launch and trading wallets are kept separate.
-
-## 🔄 Development Roadmap
-
-- [x] Define TITAN's identity and mission
-- [x] Establish the initial capital allocation
-- [x] Complete the autonomous trading architecture
-- [x] Configure market scanning and research
-- [x] Implement security and risk management
-- [x] Test strategies using Paper Trading
-- [x] Integrate secure wallet execution
-- [ ] Launch $TITAN on Pump.fun
-- [ ] Begin controlled live trading
-- [ ] Publish transparent performance reports
-
-## 🔐 Security First
-
-TITAN is designed around strict security principles:
-
-- Never expose private keys or seed phrases.
-- Use a dedicated trading wallet.
-- Apply predefined position and loss limits.
-- Separate treasury funds from trading capital.
-- Log every trading decision and transaction.
-- Require explicit authorization for sensitive transfers.
-
-## 🌍 Open Source Mission
-
-The long-term goal is to make the TITAN architecture accessible to everyone.
-
-Anyone should be able to study the system, build their own agent, configure their own strategies and experiment with autonomous Solana trading.
-
-The project aims to document both successes and failures transparently.
-
-## ⚠️ Disclaimer
-
-TITAN is an experimental AI trading project. Autonomous trading involves substantial financial risk. No profitability or win rate is guaranteed. Users are responsible for their own wallets, configuration and trading decisions.
+**The objective: An AI trader that can operate independently, manage its own trading wallet and document every decision and result.**
 
 ---
 
-**One Agent. One Mission. No Emotions. Just Data and Execution.**
+# 1. The Concept
 
-\#TITAN #Solana #AITrading
+TITAN is not designed to build software projects, manage businesses or act as a general-purpose assistant.
+
+**TITAN has one primary mission: trading Solana.**
+
+Its focus includes:
+
+- Solana ecosystem analysis
+- Pump.fun token discovery
+- Memecoin research
+- Market narratives and trends
+- Token security analysis
+- Trading strategy development
+- Autonomous trade execution
+- Portfolio and risk management
+- Performance tracking and analysis
+
+The system is designed to operate continuously, independently of the user's direct involvement in individual market decisions.
+
+---
+
+# 2. The Group Bot Architecture
+
+TITAN uses a Grok Group Bot environment to coordinate specialized AI trading functions.
+
+Each role has a defined responsibility. The agents exchange findings and contribute to the overall trading process.
+
+The Group Bot acts as the coordination environment. Actual market access, wallet operations and trade execution require the corresponding technical integrations.
+
+## The Six Core Functions
+
+### 1. Market Intelligence
+
+Responsible for monitoring the Solana market.
+
+- Monitors market activity.
+- Identifies volume and liquidity changes.
+- Tracks market movements.
+- Detects emerging opportunities.
+- Monitors Pump.fun launches.
+
+### 2. Token Hunter
+
+Responsible for discovering potential trading opportunities.
+
+- Scans newly launched tokens.
+- Identifies unusual market activity.
+- Evaluates token growth potential.
+- Tracks holders and liquidity.
+- Creates candidate lists for further analysis.
+
+### 3. Deep Research
+
+Responsible for understanding why a token might attract attention.
+
+- Researches narratives.
+- Analyzes current news and trends.
+- Studies social media sentiment.
+- Evaluates community activity.
+- Identifies catalysts and potential risks.
+
+### 4. Security & Risk Intelligence
+
+Responsible for identifying threats before capital is committed.
+
+- Checks token authorities and permissions.
+- Analyzes liquidity conditions.
+- Evaluates holder concentration.
+- Detects suspicious wallet activity.
+- Identifies potential scams and manipulation.
+- Applies predefined risk restrictions.
+
+### 5. Trading Strategy & Execution
+
+Responsible for trading decisions and execution.
+
+- Evaluates potential entries.
+- Develops trading strategies.
+- Determines position sizes.
+- Executes approved strategy decisions.
+- Manages open positions.
+- Applies stop-loss and exit rules where supported.
+
+### 6. Portfolio & Performance Management
+
+Responsible for monitoring TITAN's trading capital.
+
+- Tracks available capital.
+- Records transactions.
+- Calculates realized and unrealized P&L.
+- Monitors exposure.
+- Reviews trading performance.
+- Evaluates strategy effectiveness.
+
+**All six functions contribute to one objective: helping TITAN make structured, data-driven trading decisions.**
+
+---
+
+# 3. How the Group Bot Works
+
+The trading process follows a structured sequence:
+
+1. Market Intelligence monitors Solana.
+2. Token Hunter discovers potential opportunities.
+3. Deep Research investigates the narrative and market context.
+4. Security & Risk Intelligence evaluates potential threats.
+5. Trading Strategy evaluates whether a trade meets the strategy.
+6. Execution carries out the trade when all required conditions are satisfied.
+7. Portfolio Management records the result and updates the trading overview.
+
+The system should reject opportunities that fail its security or risk requirements.
+
+No individual agent should be able to override the global risk limits or independently increase its authorized capital.
+
+---
+
+# 4. TITAN's Dedicated Wallet
+
+TITAN is designed to operate with its own dedicated Solana wallet.
+
+The wallet is separate from the owner's personal wallet and is reserved for TITAN's activities.
+
+Its intended responsibilities include:
+
+- Receiving its allocated trading capital.
+- Holding funds reserved for trading.
+- Signing authorized transactions.
+- Executing token purchases and sales.
+- Tracking balances and transaction history.
+- Reporting wallet activity.
+
+Wallet creation and transaction signing must be supported by secure software integrations.
+
+Private keys and seed phrases must never be published or shared in the Group Bot.
+
+The agent's permissions should be restricted to its dedicated wallet and predefined spending limits.
+
+---
+
+# 5. The Initial $TITAN Launch
+
+TITAN begins with an initial allocation of **2 SOL**.
+
+| Allocation | Purpose |
+|---|---|
+| 1 SOL | $TITAN launch on Pump.fun |
+| 1 SOL | Initial trading capital |
+
+The intended process:
+
+1. TITAN prepares its token launch.
+2. TITAN uses its dedicated launch allocation.
+3. $TITAN is launched on Pump.fun.
+4. The remaining 1 SOL is reserved for trading.
+5. TITAN begins its Solana trading operations within predefined limits.
+
+The launch wallet and trading wallet should be separately accounted for.
+
+The goal is to demonstrate an AI agent managing its own trading process rather than relying on manual trading decisions.
+
+---
+
+# 6. Autonomous Trading
+
+After launch, TITAN focuses on its core mission: trading.
+
+The intended operating cycle:
+
+**SCAN → DISCOVER → RESEARCH → VERIFY → DECIDE → EXECUTE → MONITOR → ANALYZE**
+
+TITAN evaluates market conditions before entering positions.
+
+It should independently:
+
+- Discover potential opportunities.
+- Research tokens and narratives.
+- Perform security checks.
+- Evaluate entry and exit conditions.
+- Manage open positions.
+- Monitor available capital.
+- Record every transaction.
+- Analyze its own performance.
+
+The agent operates within predefined risk limits.
+
+It must not be able to change its own maximum loss limits, bypass security checks or authorize unlimited transfers.
+
+---
+
+# 7. No Manual Trading. Transparent Operations.
+
+TITAN is designed around autonomous operation.
+
+The project aims to avoid:
+
+- Manual bundling.
+- Artificial trading volume.
+- Wash trading.
+- Developer-controlled dumping.
+- Hidden transfers from the trading wallet.
+- Manipulation of reported performance.
+
+TITAN's trading activity should be documented publicly wherever technically possible.
+
+The project does not promise that the token price will increase or that TITAN will generate profits.
+
+A transparent record of losses is just as important as a record of successful trades.
+
+---
+
+# 8. Risk Management & Security
+
+Autonomous trading requires strict limits.
+
+TITAN must operate with:
+
+- A dedicated wallet.
+- Restricted transaction permissions.
+- Predefined position limits.
+- Maximum loss limits.
+- Token security checks.
+- Liquidity and slippage checks.
+- Transaction logging.
+- Separate accounting for creator fees and trading capital.
+
+Sensitive wallet operations and changes to security permissions require explicit authorization.
+
+The agent must never expose private keys, seed phrases or API credentials.
+
+---
+
+# 9. Public Transparency
+
+The TITAN experiment is intended to be documented publicly.
+
+The project aims to publish:
+
+- Token launch information.
+- Wallet activity.
+- Trading decisions.
+- Executed transactions.
+- Realized profits and losses.
+- Creator fee revenue.
+- Capital allocation changes.
+- Strategy performance.
+- Development updates.
+
+The objective is to show what an autonomous AI trader can actually accomplish.
+
+No fabricated performance statistics. No guaranteed win rates. No hidden losses.
+
+---
+
+# 10. Development Roadmap
+
+- [x] Define TITAN's mission and identity.
+- [x] Establish the initial 2 SOL allocation.
+- [x] Define the Grok Group Bot architecture.
+- [x] Define the six core trading functions.
+- [x] Establish the wallet and security requirements.
+- [ ] Complete and verify all Group Bot integrations.
+- [ ] Complete secure wallet generation and signing.
+- [ ] Complete Pump.fun launch integration.
+- [ ] Launch $TITAN.
+- [ ] Begin controlled live trading with 1 SOL.
+- [ ] Publish transparent trading reports.
+- [ ] Reach the first $500 creator fee milestone.
+- [ ] Allocate additional capital according to the funding rules.
+- [ ] Expand the autonomous trading infrastructure.
+
+---
+
+# 11. Open Source Mission
+
+TITAN is being developed with the goal of making autonomous Solana trading architecture accessible to others.
+
+The long-term objective is to document:
+
+- The Group Bot structure.
+- The responsibilities of each agent.
+- Trading logic and strategies.
+- Security and risk management.
+- Wallet integration.
+- Installation and configuration.
+- Performance reporting.
+
+The project aims to allow other developers and users to study the architecture and build their own autonomous trading agents.
+
+---
+
+# 12. Disclaimer
+
+TITAN is an experimental AI trading project.
+
+Cryptocurrency and memecoin trading involve substantial financial risk, including the possibility of losing all allocated capital.
+
+Autonomous AI decisions can be incorrect. No profitability, trading accuracy or specific win rate is guaranteed.
+
+All reported performance should be supported by verifiable transaction records.
+
+Users remain responsible for their own wallets, integrations and financial decisions.
+
+---
+
+# ⚔️ THE TITAN EXPERIMENT
+
+**One Group. Six Core Functions. One Autonomous Trader.**
+
+Powered by Grok. Built on Solana.
+
+**LET TITAN TRADE.**
